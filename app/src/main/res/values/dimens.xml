@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Jarak -->
+    <dimen name="padding_extra_small">4dp</dimen>
+    <dimen name="padding_small">8dp</dimen>
+    <dimen name="padding_medium">12dp</dimen>
+    <dimen name="padding_large">16dp</dimen>
+    <dimen name="padding_extra_large">24dp</dimen>
+    <dimen name="padding_section">32dp</dimen>
+    <!-- ruang kosong di bawah list agar item terakhir tidak tertutup FAB -->
+    <dimen name="padding_bawah_list">88dp</dimen>
+
+    <!-- Sudut membulat -->
+    <dimen name="radius_kecil">8dp</dimen>
+    <dimen name="radius_sedang">12dp</dimen>
+    <dimen name="radius_besar">16dp</dimen>
+
+    <!-- Ukuran komponen -->
+    <dimen name="ukuran_avatar_profil">56dp</dimen>
+    <dimen name="ukuran_ikon_besar">56dp</dimen>
+    <dimen name="tinggi_tombol">48dp</dimen>
+    <dimen name="ukuran_progress_tombol">20dp</dimen>
+    <dimen name="tebal_progress_tombol">2dp</dimen>
+</resources>

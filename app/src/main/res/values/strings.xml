@@ -1,3 +1,110 @@
 <resources>
-    <string name="app_name">UCP2PAM_0035</string>
+    <string name="app_name">TernakKU</string>
+
+    <!-- ================= Konfigurasi (bukan teks UI) ================= -->
+    <!-- Emulator: 10.0.2.2 | HP fisik: ganti dengan IP PC di jaringan WiFi yang sama -->
+    <string name="base_url" translatable="false">http://10.0.2.2:3000/api/v1/</string>
+    <string name="media_type_json" translatable="false">application/json</string>
+    <string name="header_authorization" translatable="false">Authorization</string>
+    <string name="format_bearer" translatable="false">Bearer %1$s</string>
+    <string name="path_auth" translatable="false">/auth/</string>
+    <string name="datastore_nama" translatable="false">sesi_ternak</string>
+    <string name="key_token" translatable="false">token</string>
+    <string name="key_username" translatable="false">username</string>
+    <!-- Kunci SavedStateHandle untuk mengirim pesan hasil antar halaman -->
+    <string name="key_pesan_hasil" translatable="false">pesan_hasil</string>
+    <string name="izin_jaringan_lokal" translatable="false">android.permission.ACCESS_LOCAL_NETWORK</string>
+    <string name="locale_id" translatable="false">id-ID</string>
+    <string name="zona_waktu_utc" translatable="false">UTC</string>
+    <string name="format_tanggal_api" translatable="false">yyyy-MM-dd</string>
+    <string name="format_tanggal_tampil" translatable="false">d MMMM yyyy</string>
+
+    <!-- ================= Judul halaman ================= -->
+    <string name="judul_login">Masuk</string>
+    <string name="judul_register">Daftar Akun</string>
+    <string name="judul_home">TernakKU</string>
+    <string name="judul_entry">Tambah Hewan</string>
+    <string name="judul_detail">Detail Hewan</string>
+    <string name="judul_edit">Edit Hewan</string>
+
+    <!-- ================= Umum ================= -->
+    <string name="btn_coba_lagi">Coba Lagi</string>
+    <string name="btn_batal">Batal</string>
+    <string name="cd_kembali">Kembali</string>
+
+    <!-- ================= Login & Register ================= -->
+    <string name="login_subjudul">Masuk untuk mengelola data hewan ternak</string>
+    <string name="label_username">Username</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="label_password_min">Password (min. %1$d karakter)</string>
+    <string name="label_konfirmasi_password">Konfirmasi Password</string>
+    <string name="cd_lihat_password">Lihat password</string>
+    <string name="cd_sembunyikan_password">Sembunyikan password</string>
+    <string name="btn_masuk">Masuk</string>
+    <string name="btn_ke_register">Belum punya akun? Daftar</string>
+    <string name="btn_daftar">Daftar</string>
+    <string name="toast_register_sukses">Registrasi berhasil, silakan masuk</string>
+    <string name="pesan_hewan_ditambahkan">Hewan berhasil ditambahkan</string>
+    <string name="pesan_hewan_diperbarui">Perubahan berhasil disimpan</string>
+    <string name="pesan_hewan_dihapus">Hewan berhasil dihapus</string>
+
+    <!-- ================= Validasi ================= -->
+    <string name="error_username_min">Username minimal %1$d karakter</string>
+    <string name="error_username_spasi">Username tidak boleh mengandung spasi</string>
+    <string name="error_email_format">Format email salah</string>
+    <string name="error_password_min">Password minimal %1$d karakter</string>
+    <string name="error_konfirmasi_password">Konfirmasi password tidak sama</string>
+    <string name="error_nama_wajib">Nama hewan wajib diisi</string>
+    <string name="error_jenis_wajib">Jenis hewan wajib diisi</string>
+    <string name="error_harga_wajib">Harga wajib diisi</string>
+    <string name="error_harga_min">Harga harus lebih dari 0</string>
+    <string name="error_harga_maks">Harga terlalu besar</string>
+    <!-- ================= Error jaringan ================= -->
+    <string name="error_koneksi">Tidak dapat terhubung ke server. Pastikan backend sudah berjalan.</string>
+    <string name="error_kode">Terjadi kesalahan (kode %1$d)</string>
+    <string name="error_umum">Terjadi kesalahan</string>
+    <string name="error_hewan_tidak_ditemukan">Hewan tidak ditemukan</string>
+
+    <!-- ================= Home ================= -->
+    <string name="sapaan">Halo, %1$s</string>
+    <string name="list_kosong">Belum ada data hewan.\nTekan + untuk menambahkan.</string>
+    <string name="cd_keluar">Keluar</string>
+    <string name="cd_tambah_hewan">Tambah hewan</string>
+    <string name="dialog_logout_judul">Keluar</string>
+    <string name="dialog_logout_pesan">Yakin ingin keluar dari akun?</string>
+    <string name="btn_keluar">Keluar</string>
+    <string name="register_subjudul">Isi data di bawah untuk mulai mengelola ternak</string>
+    <string name="btn_edit">Edit</string>
+    <string name="sapaan_subjudul">Pantau dan kelola hewan ternakmu di sini</string>
+    <string name="label_total_hewan">Total</string>
+    <string name="judul_daftar_hewan">Daftar Hewan</string>
+    <string name="format_jenis_harga">%1$s · %2$s</string>
+
+    <!-- ================= Status hewan ================= -->
+    <string name="label_status">Status</string>
+    <string name="status_tersedia">Tersedia</string>
+    <string name="status_terjual">Terjual</string>
+
+    <!-- ================= Form hewan ================= -->
+    <string name="label_nama_hewan">Nama Hewan*</string>
+    <string name="label_jenis_hewan">Jenis* (contoh: Sapi, Kambing)</string>
+    <string name="label_harga_hewan">Harga*</string>
+    <string name="prefix_rupiah">"Rp "</string>
+    <string name="label_tanggal_lahir_opsional">Tanggal Lahir (opsional)</string>
+    <string name="cd_hapus_tanggal">Hapus tanggal</string>
+    <string name="cd_pilih_tanggal">Pilih tanggal</string>
+    <string name="btn_pilih">Pilih</string>
+    <string name="keterangan_wajib">* wajib diisi</string>
+    <string name="btn_simpan">Simpan</string>
+
+    <!-- ================= Detail hewan ================= -->
+    <string name="cd_edit_hewan">Edit hewan</string>
+    <string name="label_jenis">Jenis</string>
+    <string name="label_harga">Harga</string>
+    <string name="label_tanggal_lahir">Tanggal Lahir</string>
+    <string name="nilai_kosong">-</string>
+    <string name="btn_hapus">Hapus</string>
+    <string name="dialog_hapus_judul">Hapus Data</string>
+    <string name="dialog_hapus_pesan">Yakin ingin menghapus %1$s?</string>
 </resources>

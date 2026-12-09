@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Aturan validasi, disamakan dengan backend (auth.validation.js) -->
+    <integer name="username_min_length">3</integer>
+    <integer name="password_min_length">8</integer>
+
+    <!-- Batas harga form hewan -->
+    <!-- Kolom harga di database bertipe INTEGER (maks 2.147.483.647) -->
+    <integer name="harga_maksimal">2147483647</integer>
+
+    <!-- Kode HTTP yang berarti token tidak ada / kadaluarsa -->
+    <integer name="http_unauthorized">401</integer>
+    <integer name="http_forbidden">403</integer>
+
+    <!-- Rupiah ditampilkan tanpa angka desimal -->
+    <integer name="digit_desimal_rupiah">0</integer>
+</resources>
