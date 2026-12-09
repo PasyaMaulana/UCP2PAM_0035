@@ -1,47 +1,39 @@
 package com.example.ucp2pam_0035
 
+import android.content.pm.PackageManager
+import android.os.Build
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
-import androidx.compose.foundation.layout.fillMaxSize
-import androidx.compose.foundation.layout.padding
-import androidx.compose.material3.Scaffold
-import androidx.compose.material3.Text
-import androidx.compose.runtime.Composable
-import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 import com.example.ucp2pam_0035.ui.theme.UCP2PAM_0035Theme
+import com.example.ucp2pam_0035.uicontroller.TernakApp
 
+// Satu-satunya Activity di aplikasi, semua halaman dibuat dengan Jetpack Compose
 class MainActivity : ComponentActivity() {
+    private val izinJaringanLokal =
+        registerForActivityResult(ActivityResultContracts.RequestPermission()) { }
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+        mintaIzinJaringanLokal()
         enableEdgeToEdge()
         setContent {
             UCP2PAM_0035Theme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    Greeting(
-                        name = "Android",
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                TernakApp()
             }
         }
     }
-}
 
-@Composable
-fun Greeting(name: String, modifier: Modifier = Modifier) {
-    Text(
-        text = "Hello $name!",
-        modifier = modifier
-    )
-}
-
-@Preview(showBackground = true)
-@Composable
-fun GreetingPreview() {
-    UCP2PAM_0035Theme {
-        Greeting("Android")
+    // Mulai Android 17 (API 37), izin akses jaringan lokal wajib diminta saat aplikasi berjalan.
+    // Tanpa izin ini koneksi ke backend lokal (10.0.2.2 atau IP LAN) diblokir sehingga timeout.
+    private fun mintaIzinJaringanLokal() {
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.CINNAMON_BUN) return
+        val izin = getString(R.string.izin_jaringan_lokal)
+        if (ContextCompat.checkSelfPermission(this, izin) != PackageManager.PERMISSION_GRANTED) {
+            izinJaringanLokal.launch(izin)
+        }
     }
 }
