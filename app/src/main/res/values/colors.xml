@@ -1,10 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- ================= Tema terang (biru) ================= -->
+    <color name="biru_primary">#FF1565C0</color>
+    <color name="biru_on_primary">#FFFFFFFF</color>
+    <color name="biru_primary_container">#FFD6E3FF</color>
+    <color name="biru_on_primary_container">#FF001B3E</color>
+    <color name="biru_secondary">#FF545F71</color>
+    <color name="biru_on_secondary">#FFFFFFFF</color>
+    <color name="biru_secondary_container">#FFD8E3F8</color>
+    <color name="biru_on_secondary_container">#FF111C2B</color>
+    <color name="biru_tertiary">#FF0288D1</color>
+    <color name="biru_on_tertiary">#FFFFFFFF</color>
+    <color name="biru_tertiary_container">#FFCDE5FF</color>
+    <color name="biru_on_tertiary_container">#FF001D32</color>
+    <color name="biru_error">#FFBA1A1A</color>
+    <color name="biru_on_error">#FFFFFFFF</color>
+    <color name="biru_error_container">#FFFFDAD6</color>
+    <color name="biru_on_error_container">#FF410002</color>
+    <color name="biru_background">#FFFFFFFF</color>
+    <color name="biru_on_background">#FF191C20</color>
+    <color name="biru_surface">#FFFFFFFF</color>
+    <color name="biru_on_surface">#FF191C20</color>
+    <color name="biru_surface_variant">#FFE0E2EC</color>
+    <color name="biru_on_surface_variant">#FF44474E</color>
+    <color name="biru_outline">#FF74777F</color>
+    <color name="biru_outline_variant">#FFC4C6D0</color>
+    <color name="biru_surface_container_lowest">#FFFFFFFF</color>
+    <color name="biru_surface_container_low">#FFF2F3FA</color>
+    <color name="biru_surface_container">#FFECEEF4</color>
+    <color name="biru_surface_container_high">#FFE6E8EE</color>
+    <color name="biru_surface_container_highest">#FFE1E2E9</color>
+
+    <!-- ================= Tema gelap (biru) ================= -->
+    <color name="biru_gelap_primary">#FFA9C7FF</color>
+    <color name="biru_gelap_on_primary">#FF003063</color>
+    <color name="biru_gelap_primary_container">#FF00468C</color>
+    <color name="biru_gelap_on_primary_container">#FFD6E3FF</color>
+    <color name="biru_gelap_secondary">#FFBCC7DC</color>
+    <color name="biru_gelap_on_secondary">#FF273141</color>
+    <color name="biru_gelap_secondary_container">#FF3D4758</color>
+    <color name="biru_gelap_on_secondary_container">#FFD8E3F8</color>
+    <color name="biru_gelap_tertiary">#FF93CCFF</color>
+    <color name="biru_gelap_on_tertiary">#FF003352</color>
+    <color name="biru_gelap_tertiary_container">#FF004B74</color>
+    <color name="biru_gelap_on_tertiary_container">#FFCDE5FF</color>
+    <color name="biru_gelap_error">#FFFFB4AB</color>
+    <color name="biru_gelap_on_error">#FF690005</color>
+    <color name="biru_gelap_error_container">#FF93000A</color>
+    <color name="biru_gelap_on_error_container">#FFFFDAD6</color>
+    <color name="biru_gelap_background">#FF111318</color>
+    <color name="biru_gelap_on_background">#FFE1E2E9</color>
+    <color name="biru_gelap_surface">#FF111318</color>
+    <color name="biru_gelap_on_surface">#FFE1E2E9</color>
+    <color name="biru_gelap_surface_variant">#FF44474E</color>
+    <color name="biru_gelap_on_surface_variant">#FFC4C6D0</color>
+    <color name="biru_gelap_outline">#FF8E9099</color>
+    <color name="biru_gelap_outline_variant">#FF44474E</color>
+    <color name="biru_gelap_surface_container_lowest">#FF0C0E13</color>
+    <color name="biru_gelap_surface_container_low">#FF191C20</color>
+    <color name="biru_gelap_surface_container">#FF1D2024</color>
+    <color name="biru_gelap_surface_container_high">#FF272A2F</color>
+    <color name="biru_gelap_surface_container_highest">#FF32353A</color>
+
+    <!-- Warna status hewan (mode terang; mode gelap di values-night) -->
+    <color name="status_tersedia_latar">#FFDDF4E4</color>
+    <color name="status_tersedia_teks">#FF1B6E3A</color>
+    <color name="status_terjual_latar">#FFFDE2E1</color>
+    <color name="status_terjual_teks">#FFB3261E</color>
 </resources>

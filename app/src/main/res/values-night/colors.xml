@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Warna status hewan untuk mode gelap -->
+    <color name="status_tersedia_latar">#FF1E4D2E</color>
+    <color name="status_tersedia_teks">#FFA8E6BC</color>
+    <color name="status_terjual_latar">#FF5C1F1C</color>
+    <color name="status_terjual_teks">#FFFFB4AB</color>
+</resources>
